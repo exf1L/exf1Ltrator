@@ -43,9 +43,9 @@ DEFAULT_UA_LIST = [
 COMMON_PASS_SUFFIXES = ["", "123", "1234", "12345", "1", "12", "!", "@", "#", "2023", "2024", "2025", "2026"]
 COMMON_PREFIXES = ["", "the", "my", "its"]
 
-# 
+
 # helper functions
-# 
+
 
 def load_lines(path: str) -> List[str]:
     if not path or not os.path.isfile(path):
@@ -80,7 +80,7 @@ def resolve_ip(url: str) -> str:
     return "unknown"
 
 
-# 
+
 # Smart pass geneeration , creates high quality password guesses instead of random bruteforcing
 
 def leetspeak(word: str) -> List[str]:
