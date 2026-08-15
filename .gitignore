@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#  project-specific additions
+successful_logins.json
+wordlist.txt
+password_wordlist.txt
+student_wordlist.txt
+user.txt
